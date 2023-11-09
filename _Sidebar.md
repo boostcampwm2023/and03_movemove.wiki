@@ -15,7 +15,7 @@
 <summary>1주차</summary>
 
 <ul>
-    <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/1%EC%A3%BC%EC%B0%A8">1주차</a></li>
+    <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/1%EC%A3%BC%EC%B0%A8">Day02</a></li>
     <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/Day03">Day03</a></li>
     <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/Day04">Day04</a></li>
 </ul>
