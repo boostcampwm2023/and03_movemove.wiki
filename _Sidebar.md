@@ -8,9 +8,7 @@
     <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%EC%9A%94%EA%B5%AC-%EC%82%AC%ED%95%AD#%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EB%AA%A9%EB%A1%9D">요구사항</a></li>
   </ul>
 <h2> 회의록 </h2>
-<h2> 뭅뭅 개발기 </h2>
-  
-
+ 
 
 <details>
 <summary>1주차</summary>
@@ -22,3 +20,7 @@
 </ul>
 
 </details>
+
+<h2> 뭅뭅 개발 일지</h2>
+  <ul>
+    <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/VersionCatalog-%EC%A0%81%EC%9A%A9%EC%97%90-%EA%B4%80%ED%95%B4">VersionCatalog 적용에 관해</a></li>
