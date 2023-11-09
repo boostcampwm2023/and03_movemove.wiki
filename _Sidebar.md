@@ -8,6 +8,7 @@
     <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%EC%9A%94%EA%B5%AC-%EC%82%AC%ED%95%AD#%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EB%AA%A9%EB%A1%9D">요구사항</a></li>
   </ul>
 <h2> 회의록 </h2>
+<h2> 뭅뭅 개발기 </h2>
   
 
 
