@@ -22,4 +22,4 @@
 </details>
 
 <h2> 뭅뭅 개발 일지</h2>
-    <li><a href="https://blothhundr.tistory.com/189">[지호] VersionCatalog 적용기</a></li>
+    <li><a href="https://blothhundr.tistory.com/189">VersionCatalog 적용기</a></li>
