@@ -25,6 +25,8 @@
 
 김민조
 <ul>
+   <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D-%EC%A1%B0%EC%82%AC">기술 스택 조사 (Compose,Clean Architecture,Kotest) </a></li>
+
 </ul>
 
 장지호
