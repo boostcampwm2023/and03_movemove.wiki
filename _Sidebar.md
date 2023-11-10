@@ -50,7 +50,7 @@
 BE
 <ul>
 <li> <a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%5BBE%5D-NoSQL"> NoSQL </a> </li>
-<li> <a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%5BBE%5D-CI-CD"> NoSQL </a> </li>
+<li> <a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%5BBE%5D-CI-CD">CI/CD </a> </li>
 
 </ul>
 
