@@ -31,9 +31,7 @@
 </ul>
 
 장지호
-<summary>개인 회고
-
-</summary>
+<summary>개인 회고</summary>
 <ul>
     <li><a href="https://blothhundr.tistory.com/189">VersionCatalog 적용기</a></li>
 </ul>
