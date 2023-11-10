@@ -23,6 +23,13 @@
 <h2> ✏️ MoveMove 개발 일지</h2>
 
 김민조
+<details>
+<summary>개인 회고</summary>
+
+<ul>
+    <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%5BK006_%EA%B9%80%EB%AF%BC%EC%A1%B0%5D-%EA%B0%9C%EC%9D%B8%ED%9A%8C%EA%B3%A0-1%EC%A3%BC%EC%B0%A8">1주차</a></li>
+</ul>
+</details>
 <ul>
    <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D-%EC%A1%B0%EC%82%AC">기술 스택 조사 (Compose,Clean Architecture,Kotest) </a></li>
    <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/Compose-%EC%A0%81%EC%9D%91%EA%B8%B0"> Compose 적응기 </a></li>
