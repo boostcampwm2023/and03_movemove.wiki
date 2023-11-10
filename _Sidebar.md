@@ -32,6 +32,12 @@
 
 장지호
 <summary>개인 회고</summary>
+
+<ul>
+    <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%F0%9F%93%86-Daily-Scrum#-day02">Day02</a></li>
+    <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%F0%9F%93%86-Daily-Scrum#-day03">Day03</a></a></li>
+    <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%F0%9F%93%86-Daily-Scrum#-day04">Day04</a></li>
+</ul>
 <ul>
     <li><a href="https://blothhundr.tistory.com/189">VersionCatalog 적용기</a></li>
 </ul>
