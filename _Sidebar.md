@@ -1,5 +1,5 @@
 <h2> 👪 남녀노소 Tech Blog</h2>
-우리가 왜 이런 선택을 했을까?
+우리는 왜 이런 선택을 했을까?
 <h2> 🗣 Ground Rule</h2>
   <ul>
     <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%F0%9F%93%96-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0">📖 그라운드 룰</a></li>
