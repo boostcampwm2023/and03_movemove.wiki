@@ -53,7 +53,7 @@
 <summary>개인 회고</summary>
 
 <ul>
-    <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%5BK039_%EC%A1%B0%EC%A4%80%EC%9E%A5%5D-%EA%B0%9C%EC%9D%B8%ED%9A%8C%EA%B3%A0#week-1-%ED%9A%8C%EA%B3%A0">1주차</a></li>
+    <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%5BK039_%EC%A1%B0%EC%A4%80%EC%9E%A5%5D-%EA%B0%9C%EC%9D%B8%ED%9A%8C%EA%B3%A0#-%EB%AC%B4%EC%97%87%EC%9D%84-%ED%96%88%EB%82%98%EC%9A%94">1주차</a></li>
 </ul>
 
 </details>
