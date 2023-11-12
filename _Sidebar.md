@@ -49,6 +49,14 @@
 </ul>
 
 조준장
+<details>
+<summary>개인 회고</summary>
+
+<ul>
+    <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%5BK034_%EC%9E%A5%EC%A7%80%ED%98%B8%5D-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0-1%EC%A3%BC%EC%B0%A8">1주차</a></li>
+</ul>
+
+</details>
 <ul>
     <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%E2%9C%8F%EF%B8%8F-MoveMove-Tech-%EC%A1%B0%EC%A4%80%EC%9E%A5">MediaPlayer vs ExoPlayer</a></li>
 </ul>
