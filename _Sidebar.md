@@ -14,9 +14,9 @@
 <summary>1주차</summary>
 
 <ul>
-    <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%F0%9F%93%86-Daily-Scrum-Week1#-day02">Day02</a></li>
-    <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%F0%9F%93%86-Daily-Scrum-Week1#-day03">Day03</a></a></li>
-    <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%F0%9F%93%86-Daily-Scrum-Week1#-day04">Day04</a></li>
+    <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%F0%9F%93%86-Daily-Scrum-Week-1#-day02">Day02</a></li>
+    <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%F0%9F%93%86-Daily-Scrum-Week-1#-day03">Day03</a></a></li>
+    <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%F0%9F%93%86-Daily-Scrum-Week-1#-day04">Day04</a></li>
 </ul>
 
 </details>
