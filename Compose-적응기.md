@@ -10,3 +10,42 @@
 <p align="center">
 <img src="https://github.com/boostcampwm2023/and03_movemove/assets/55921031/dd07c051-06a8-4ea9-93ef-ec5c5c5bbc50" alt="image" width="300" height="500">
 </p>
+
+Codelab 에서 State Hoisting과 lazycolumn, remember에 대한 기초 개념을 학습하였습니다
+
+```
+@Composable
+fun Greeting(name: String) {
+    var expanded by remember { mutableStateOf(false) }
+    val extraPadding by animateDpAsState(
+        targetValue = if (expanded) 48.dp else 0.dp,
+        label = "",
+        animationSpec = tween(durationMillis = 2000)
+    )
+    Surface(
+        color = MaterialTheme.colorScheme.primary,
+        modifier = Modifier.padding(horizontal = 8.dp, vertical = 4.dp)
+    ) {
+        Row(modifier = Modifier.padding(24.dp)) {
+            Column(
+                modifier = Modifier
+                    .weight(1f)
+                    .padding(bottom = extraPadding)
+            ) {
+                Text(text = "Hello,")
+                Text(text = "$name!")
+            }
+            OutlinedButton(onClick = { expanded = !expanded }) {
+                Text(
+                    text = if (expanded) "Show less" else "Show more",
+                    color = Color.White
+                )
+            }
+        }
+    }
+}
+```
+- expanded가 갱신되면 Greeting 함수가 Recomposition이 되고 expnaded 값에 맞게 extraPadding이 갱신됩니다
+- 갱신된 변수들이 뷰 변경 로직에 관여합니다. (Column의 padding + Text의 text)
+- by 키워드로 expanded.value가 아닌 expanded로 사용할 수 있습니다
+
