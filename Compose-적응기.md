@@ -6,6 +6,7 @@
 <p align="center">
 <img src="https://github.com/boostcampwm2023/and03_movemove/assets/55921031/c9ad893f-73c3-4828-a933-8e06e228ff9d" alt="image" width="300" height="500">
 </p>
+
 - 현재는 K039 캠퍼의 조언에 따라 Developer 의 Basics Codelab을 수강하고 있습니다. 
 <p align="center">
 <img src="https://github.com/boostcampwm2023/and03_movemove/assets/55921031/dd07c051-06a8-4ea9-93ef-ec5c5c5bbc50" alt="image" width="300" height="500">
