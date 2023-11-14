@@ -6,7 +6,7 @@
 <h2> 🗣 Ground Rule</h2>
   <ul>
     <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%F0%9F%93%96-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0">📖 그라운드 룰</a>
- <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%EB%82%A8%EB%85%80%EB%85%B8%EC%86%8C-%EC%95%88%EB%93%9C%EB%A1%9C%EC%9D%B4%EB%93%9C-%ED%8C%80%EC%9D%80-%EC%99%9C-%EC%9D%B4%EB%9F%B0-%EC%84%A0%ED%83%9D%EC%9D%84-%ED%96%88%EB%8A%94%EA%B0%80%3F">📖 그라운드 룰</a>
+ <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%EB%82%A8%EB%85%80%EB%85%B8%EC%86%8C-%EC%95%88%EB%93%9C%EB%A1%9C%EC%9D%B4%EB%93%9C-%ED%8C%80%EC%9D%80-%EC%99%9C-%EC%9D%B4%EB%9F%B0-%EC%84%A0%ED%83%9D%EC%9D%84-%ED%96%88%EB%8A%94%EA%B0%80%3F">💻 남녀노소 안드로이드 코딩 컨벤션</a>
   </ul>
 <h2>💃 MoveMove</h2>
   <ul>
