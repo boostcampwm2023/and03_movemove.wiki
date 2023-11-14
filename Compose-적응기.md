@@ -12,7 +12,9 @@
 <img src="https://github.com/boostcampwm2023/and03_movemove/assets/55921031/dd07c051-06a8-4ea9-93ef-ec5c5c5bbc50" alt="image" width="300" height="500">
 </p>
 
-Codelab 에서 State Hoisting과 lazycolumn, remember에 대한 기초 개념을 학습하였습니다
+## Devloper Basics Codelab 
+- https://developer.android.com/codelabs/jetpack-compose-basics#0
+- Codelab 에서 State Hoisting과 lazycolumn, remember에 대한 기초 개념을 학습하였습니다.
 
 ```
 @Composable
@@ -46,7 +48,39 @@ fun Greeting(name: String) {
     }
 }
 ```
-- expanded가 갱신되면 Greeting 함수가 Recomposition이 되고 expnaded 값에 맞게 extraPadding이 갱신됩니다
+- expanded가 갱신되면 Greeting 함수가 Recomposition이 되고 expnaded 값에 맞게 extraPadding이 갱신됩니다.
 - 갱신된 변수들이 뷰 변경 로직에 관여합니다. (Column의 padding + Text의 text)
-- by 키워드로 expanded.value가 아닌 expanded로 사용할 수 있습니다
+- by 키워드로 expanded.value가 아닌 expanded로 사용할 수 있습니다.
 
+``` 
+@Composable
+fun MyApp() {
+    var shouldShowOnboarding by rememberSaveable { mutableStateOf(true) }
+    if (shouldShowOnboarding) {
+        OnboardingScreen(onContinueClicked = { shouldShowOnboarding = false })
+    } else {
+        Greetings()
+    }
+}
+
+@Composable
+fun OnboardingScreen(onContinueClicked: () -> Unit) {
+
+    Column(
+        modifier = Modifier.fillMaxSize(),
+        verticalArrangement = Arrangement.Center,
+        horizontalAlignment = Alignment.CenterHorizontally
+    ) {
+        Text("Welcome to the Basics Codelab!")
+        Button(
+            modifier = Modifier.padding(vertical = 24.dp),
+            onClick = onContinueClicked
+        ) {
+            Text("Continue")
+        }
+    }
+}
+
+```
+- 고차함수 형식으로 MyApp 에서 상태를 변경하는 함수를 OnboardingScreen함수에 넘깁니다.
+- 위와 같은 방식을 State Hoisting으로 학습하였습니다.
