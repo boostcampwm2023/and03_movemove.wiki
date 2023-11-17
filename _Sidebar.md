@@ -41,7 +41,7 @@
 <summary>Team Android</summary>
 
 <ul>
-   <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%F0%9F%93%86-Daily-Scrum-Week-2#-day06">페이저와 ExoPlayer 최적화</a></li>
+   <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%ED%8E%98%EC%9D%B4%EC%A0%80%EC%99%80-ExoPlayer-%EC%B5%9C%EC%A0%81%ED%99%94">페이저와 ExoPlayer 최적화</a></li>
 </ul>
 
 </details>
