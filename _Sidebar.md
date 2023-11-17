@@ -106,8 +106,11 @@ BE
 <summary>팀 회고</summary>
 
 <ul>
-    <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%5BK034_%EC%9E%A5%EC%A7%80%ED%98%B8%5D-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0-1%EC%A3%BC%EC%B0%A8">1주차</a></li>
+    <li><a href="https://jungle-heaven-58e.notion.site/231110-553a8c2c4fcc481f9ad8bd2526265ec2?pvs=4">1주차</a></li>
 </ul>
 
+<ul>
+    <li><a href="https://jungle-heaven-58e.notion.site/231117-577e5bfcf7014d15ab2454c29aaa573e?pvs=4">2주차</a></li>
+</ul>
 </details>
 
