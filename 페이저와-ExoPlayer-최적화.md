@@ -24,5 +24,11 @@
 
 ![image](https://github.com/boostcampwm2023/and03_movemove/assets/82919343/a3c9ede1-a0a6-4291-be58-eff415d08e2c)
 
+`ExoPlayer` 와 `PlayerView` 를 `Activity` 나 `Fragment` 의 프로퍼티로 보유하고 있도록 구현할 수 있다면 참 좋았겠습니다.
+
+`by Lazy` 를 통해 생성을 늦춰 **할 수 있는 최대한의 최적화**를 해볼 수 있었을테니까요. 다만 저희는 `Screen-Level-Composable` 로 구현하고 있으므로,
+
+이와 같은 해결법을 실행하기 위해서는 `remember` 를 활용하여야 했습니다.
+
 작성중..
 
