@@ -36,6 +36,16 @@
 
 <h2> ✏️ MoveMove 개발 일지</h2>
 
+
+<details>
+<summary>Team Android</summary>
+
+<ul>
+   <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%F0%9F%93%86-Daily-Scrum-Week-2#-day06">페이저와 ExoPlayer 최적화</a></li>
+</ul>
+
+</details>
+
 김민조
 <details>
 <summary>개인 회고</summary>
