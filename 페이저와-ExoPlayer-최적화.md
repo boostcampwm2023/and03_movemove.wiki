@@ -24,4 +24,5 @@
 
 ![image](https://github.com/boostcampwm2023/and03_movemove/assets/82919343/a3c9ede1-a0a6-4291-be58-eff415d08e2c)
 
+작성중..
 
