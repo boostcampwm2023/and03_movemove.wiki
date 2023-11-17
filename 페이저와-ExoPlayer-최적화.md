@@ -1,1 +1,2 @@
-.
+# 동기
+<img src="[/img/myImg.png](https://github.com/boostcampwm2023/and03_movemove/assets/82919343/423a97fd-7a69-448f-aeef-b0bb864f53de)" width="300" height="300"><img src="[/img/myImg.png](https://github.com/boostcampwm2023/and03_movemove/assets/82919343/9f1fceaa-32af-4b3f-aea5-12aa654c4ff1)" width="300" height="300">
