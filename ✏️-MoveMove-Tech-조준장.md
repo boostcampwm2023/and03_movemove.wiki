@@ -27,10 +27,10 @@ MediaPlayer와 ExoPlayer는 안드로이드에서 미디어 재생을 위한 두
 </details>
 
 <details>
-    <summary>ExoPlayer를 생성하고 재구성하는 방식 vs 한 개의 ExoPlayer를 재사용하는 방식</summary>
+    <summary>비디오 스트리밍 최적화</summary>
 
 
-# ExoPlayer를 생성하고 재구성하는 방식 vs 한 개의 ExoPlayer를 재사용하는 방식
+# 비디오 스트리밍 최적화
 
 ## ExoPlayer를 하나만 생성하고 재구성하는 방식
 ### 장점
