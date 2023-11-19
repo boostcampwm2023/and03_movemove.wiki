@@ -88,6 +88,11 @@
 </details>
 <ul>
     <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%E2%9C%8F%EF%B8%8F-MoveMove-Tech-%EC%A1%B0%EC%A4%80%EC%9E%A5">MediaPlayer vs ExoPlayer</a></li>
+<li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%E2%9C%8F%EF%B8%8F-MoveMove-Tech-%EC%A1%B0%EC%A4%80%EC%9E%A5">비디오 스트리밍 최적화</a></li>
+
+
+
+
 </ul>
 
 장민석
