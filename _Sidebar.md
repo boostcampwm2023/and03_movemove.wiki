@@ -129,6 +129,8 @@ BE
 <ul>
     <li><a href="https://jungle-heaven-58e.notion.site/231110-553a8c2c4fcc481f9ad8bd2526265ec2?pvs=4">1주차</a></li>
     <li><a href="https://jungle-heaven-58e.notion.site/231117-577e5bfcf7014d15ab2454c29aaa573e?pvs=4">2주차</a></li>
+    <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%F0%9F%93%86-Daily-Scrum-Week-3">3주차</a></li>
+
 </ul>
 </details>
 
