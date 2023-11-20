@@ -56,3 +56,20 @@
             "prettier.tabWidth": 2
         }
         ```
+- Mongoose를 사용할 때 custom provider를 작성하지 않고 MongooseModule과 InjectModel을 사용합니다.
+  - [NestJS공식문서](https://docs.nestjs.com/techniques/mongodb)
+  - [Custom Provider VS MongooseModule](https://stackoverflow.com/questions/62350933/nestjs-different-beetween-mongoose-model-provider-and-mongoosemodule-forfeature)
+- Swagger 스펙 명시 시 데코레이터 대신 NestJS CLI를 최대한 활용하여 작성합니다.
+  ```tsx
+  @ApiProperty({ description: '유저 닉네임', example: '페이커' })
+  nickname: string;
+  ```
+  ```tsx
+  /**
+   * 유저 닉네임
+   * @example '페이커'
+   */
+   nickname: string;
+  ```
+  
+
