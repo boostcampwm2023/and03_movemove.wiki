@@ -74,6 +74,7 @@
 </details>
 <ul>
     <li><a href="https://blothhundr.tistory.com/189">VersionCatalog 적용기</a></li>
+    <li><a href="https://blothhundr.tistory.com/188">Third-Party-Library 없이 비디오 컷 편집 기능 구현하기</a></li>
 </ul>
 
 조준장
@@ -89,9 +90,6 @@
 <ul>
     <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%E2%9C%8F%EF%B8%8F-MoveMove-Tech-%EC%A1%B0%EC%A4%80%EC%9E%A5">MediaPlayer vs ExoPlayer</a></li>
 <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%E2%9C%8F%EF%B8%8F-MoveMove-Tech-%EC%A1%B0%EC%A4%80%EC%9E%A5">비디오 스트리밍 최적화</a></li>
-
-
-
 
 </ul>
 
