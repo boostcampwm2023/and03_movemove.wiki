@@ -37,6 +37,14 @@
 </ul>
 </details>
 
+<details>
+<summary>3주차</summary>
+<ul>
+    <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%F0%9F%93%86-Daily-Scrum-Week-3#-day11">Day11</a></li>
+    <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%F0%9F%93%86-Daily-Scrum-Week-3#-day12">Day02</a></li>
+</ul>
+</details>
+
 <h2> ✏️ MoveMove 개발 일지</h2>
 
 
