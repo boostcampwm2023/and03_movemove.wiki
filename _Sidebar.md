@@ -89,7 +89,7 @@
 <ul>
     <li><a href="https://blothhundr.tistory.com/189">VersionCatalog 적용기</a></li>
     <li><a href="https://blothhundr.tistory.com/188">Third-Party-Library 없이 비디오 컷 편집 기능 구현하기</a></li>
-    <li><a href="https://blothhundr.tistory.com/193">Ktor 적용기 (feat.Ktor Generics Response Handler)</a><li>
+    <li><a href="https://blothhundr.tistory.com/193">Ktor 적용기 (feat.Ktor Generics Response Handler)</a></li>
 </ul>
 
 조준장
