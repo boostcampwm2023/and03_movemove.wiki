@@ -51,6 +51,8 @@
 <summary>4주차</summary>
 <ul>
     <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%F0%9F%93%86-Daily-Scrum-Week-4#-day16">Day16</a></li>
+    <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%F0%9F%93%86-Daily-Scrum-Week-4#-day17">Day16</a></li>
+
 </ul>
 </details>
 
