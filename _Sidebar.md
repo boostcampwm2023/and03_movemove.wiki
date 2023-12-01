@@ -102,6 +102,7 @@
     <li><a href="https://blothhundr.tistory.com/190">Glide 와 Coil 은 각각 어떻게 이미지를 불러오는가?</a></li>
     <li><a href="https://blothhundr.tistory.com/188">Third-Party-Library 없이 비디오 컷 편집 기능 구현하기</a></li>
     <li><a href="https://blothhundr.tistory.com/193">Ktor 적용기 (feat.Ktor Generics Response Handler)</a></li>
+    <li><a href="https://blothhundr.tistory.com/194">ImageCropper 라이브러리 없이 구현하기</a></li>
 </ul>
 
 조준장
