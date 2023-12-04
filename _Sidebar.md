@@ -57,6 +57,11 @@
 </ul>
 </details>
 
+<details>
+<summary>5주차</summary>
+<ul>
+    <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%F0%9F%93%86-Daily-Scrum-Week-5#-day20">Day20</a></li>
+</ul>
 <h2> ✏️ MoveMove 개발 일지</h2>
 
 
