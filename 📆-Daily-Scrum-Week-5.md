@@ -46,8 +46,8 @@
 
 ### backend
 
-- 
-- 
+- NAT Gateway를 통한 Private Subnet 인터넷 연결
+- NCP Base 이미지로부터 ffmpeg 라이브러리 설치 
 
 ## 
 
