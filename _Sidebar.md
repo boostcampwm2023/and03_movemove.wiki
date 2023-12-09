@@ -105,6 +105,7 @@
     <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%5BK034_%EC%9E%A5%EC%A7%80%ED%98%B8%5D-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0-2%EC%A3%BC%EC%B0%A8">2주차</a></li>
     <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%5BK034_%EC%9E%A5%EC%A7%80%ED%98%B8%5D-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0-3%EC%A3%BC%EC%B0%A8">3주차</a></li>
     <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%5BK034_%EC%9E%A5%EC%A7%80%ED%98%B8%5D-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0-4%EC%A3%BC%EC%B0%A8">4주차</a></li>
+    <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%5BK034_%EC%9E%A5%EC%A7%80%ED%98%B8%5D-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0-5%EC%A3%BC%EC%B0%A8">5주차</a></li>
 </ul>
 
 </details>
@@ -115,6 +116,7 @@
     <li><a href="https://blothhundr.tistory.com/193">Ktor 적용기 (feat.Ktor Generics Response Handler)</a></li>
     <li><a href="https://blothhundr.tistory.com/194">ImageCropper 라이브러리 없이 구현하기</a></li>
     <li><a href="https://blothhundr.tistory.com/196">AccessToken 재발급과 예외 처리 (feat.Ktor)</a></li>
+    <li><a href="https://blothhundr.tistory.com/199">Third-Party-Library 없이 영상으로부터 빠르게 프레임 추출하기 (feat.YUV)</a></li>
 </ul>
 
 조준장
