@@ -13,6 +13,7 @@
 <h2>💃 MoveMove</h2>
   <ul>
     <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%EC%9A%94%EA%B5%AC-%EC%82%AC%ED%95%AD#%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EB%AA%A9%EB%A1%9D">요구사항</a></li>
+    <li><a href="https://www.figma.com/file/OOlhFXYgTICyPE66VB1dM7/Untitled?type=design&node-id=0-1&mode=design">디자인</a></li>
   </ul>
 
 <h2> 🌱 Daily Scrum </h2>
