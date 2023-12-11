@@ -123,6 +123,7 @@
 <ul>
   <li><a href="https://movemove-backend.notion.site/VOD-Station-1-Cloud-Function-API-Gateway-3607d938c1344348a56f05d90f1c6730?pvs=4">VOD Station 대체 (1) Cloud Function, API Gateway</a></li>
   <li><a href="https://movemove-backend.notion.site/ffmpeg-1-fe829bdf2e64465899081270a69f8d2f?pvs=4">ffmpeg (1)</a></li>
+  <li><a href="https://movemove-backend.notion.site/NestJS-3-Exception-Filter-823c8d2ead4045eb837fb437cb061e9b?pvs=4">NestJS (3) Exception Filter</a></li>
 </ul>
 
 BE
