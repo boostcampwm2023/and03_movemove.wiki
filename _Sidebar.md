@@ -168,10 +168,13 @@
 <details>
 <summary>개인 회고</summary>
 <ul>
-  <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%5BJ162-%ED%95%98%EC%B1%84%EB%A6%AC%5D-%EA%B0%9C%EC%9D%B8%ED%9A%8C%EA%B3%A0-1%EC%A3%BC%EC%B0%A8">1주차</li>
-  <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%5BJ162-%ED%95%98%EC%B1%84%EB%A6%AC%5D-%EA%B0%9C%EC%9D%B8%ED%9A%8C%EA%B3%A0-2%EC%A3%BC%EC%B0%A8">2주차</li>
-  <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%5BJ162-%ED%95%98%EC%B1%84%EB%A6%AC%5D-%EA%B0%9C%EC%9D%B8%ED%9A%8C%EA%B3%A0-3%EC%A3%BC%EC%B0%A8">3주차</li>
-  <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%5BJ162-%ED%95%98%EC%B1%84%EB%A6%AC%5D-%EA%B0%9C%EC%9D%B8%ED%9A%8C%EA%B3%A0-5%EC%A3%BC%EC%B0%A8">5주차</li>
+  <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%5BJ162-%ED%95%98%EC%B1%84%EB%A6%AC%5D-%EA%B0%9C%EC%9D%B8%ED%9A%8C%EA%B3%A0-1%EC%A3%BC%EC%B0%A8">1주차</a></li>
+  <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%5BJ162-%ED%95%98%EC%B1%84%EB%A6%AC%5D-%EA%B0%9C%EC%9D%B8%ED%9A%8C%EA%B3%A0-2%EC%A3%BC%EC%B0%A8">2주차</a></li>
+  <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%5BJ162-%ED%95%98%EC%B1%84%EB%A6%AC%5D-%EA%B0%9C%EC%9D%B8%ED%9A%8C%EA%B3%A0-3%EC%A3%BC%EC%B0%A8">3주차</a></li>
+  <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%5BJ162-%ED%95%98%EC%B1%84%EB%A6%AC%5D-%EA%B0%9C%EC%9D%B8%ED%9A%8C%EA%B3%A0-5%EC%A3%BC%EC%B0%A8">5주차</a></li>
+</ul>
+<ul>
+  <li><a href="https://movemove-backend.notion.site/VOD-Station-1-Cloud-Function-API-Gateway-3607d938c1344348a56f05d90f1c6730?pvs=4">VOD Station 대체 (1) Cloud Function, API Gateway</a></li>
 </ul>
 </details>
 
