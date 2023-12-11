@@ -88,36 +88,13 @@
 </details>
 
 **김민조**
-<details>
-<summary>개인 회고</summary>
-
-<ul>
-    <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%5BK006_%EA%B9%80%EB%AF%BC%EC%A1%B0%5D-%EA%B0%9C%EC%9D%B8%ED%9A%8C%EA%B3%A0-1%EC%A3%BC%EC%B0%A8">1주차</a></li>
-    <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%5BK006-%EA%B9%80%EB%AF%BC%EC%A1%B0%5D-%EA%B0%9C%EC%9D%B8%ED%9A%8C%EA%B3%A0-2%EC%A3%BC%EC%B0%A8">2주차</a></li>
-    <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%5BK006-%EA%B9%80%EB%AF%BC%EC%A1%B0%5D-%EA%B0%9C%EC%9D%B8%ED%9A%8C%EA%B3%A0-3%EC%A3%BC%EC%B0%A8">3주차</a></li>
-    <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%5BK006-%EA%B9%80%EB%AF%BC%EC%A1%B0%5D-%EA%B0%9C%EC%9D%B8%ED%9A%8C%EA%B3%A0-4%EC%A3%BC%EC%B0%A8">4주차</a></li>
-
-
-</ul>
-</details>
 <ul>
    <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/Compose-%EC%A0%81%EC%9D%91%EA%B8%B0"> Compose 적응기 </a></li>
 
 </ul>
 
 **장지호**
-<details>
-<summary>개인 회고</summary>
 
-<ul>
-    <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%5BK034_%EC%9E%A5%EC%A7%80%ED%98%B8%5D-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0-1%EC%A3%BC%EC%B0%A8">1주차</a></li>
-    <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%5BK034_%EC%9E%A5%EC%A7%80%ED%98%B8%5D-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0-2%EC%A3%BC%EC%B0%A8">2주차</a></li>
-    <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%5BK034_%EC%9E%A5%EC%A7%80%ED%98%B8%5D-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0-3%EC%A3%BC%EC%B0%A8">3주차</a></li>
-    <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%5BK034_%EC%9E%A5%EC%A7%80%ED%98%B8%5D-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0-4%EC%A3%BC%EC%B0%A8">4주차</a></li>
-    <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%5BK034_%EC%9E%A5%EC%A7%80%ED%98%B8%5D-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0-5%EC%A3%BC%EC%B0%A8">5주차</a></li>
-</ul>
-
-</details>
 <ul>
     <li><a href="https://blothhundr.tistory.com/189">VersionCatalog 적용기</a></li>
     <li><a href="https://blothhundr.tistory.com/190">Glide 와 Coil 은 각각 어떻게 이미지를 불러오는가?</a></li>
@@ -129,18 +106,6 @@
 </ul>
 
 **조준장**
-<details>
-<summary>개인 회고</summary>
-
-<ul>
-    <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%5BK039_%EC%A1%B0%EC%A4%80%EC%9E%A5%5D-%ED%9A%8C%EA%B3%A0#1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0">1주차</a></li>
- <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%5BK039_%EC%A1%B0%EC%A4%80%EC%9E%A5%5D-%ED%9A%8C%EA%B3%A0#1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0">2주차</a></li>
-<li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%5BK039_%EC%A1%B0%EC%A4%80%EC%9E%A5%5D-%ED%9A%8C%EA%B3%A0#3%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0">3주차</a></li>
-<li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%5BK039_%EC%A1%B0%EC%A4%80%EC%9E%A5%5D-%ED%9A%8C%EA%B3%A0#3%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0">4주차</a></li>
-<li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%5BK039_%EC%A1%B0%EC%A4%80%EC%9E%A5%5D-%ED%9A%8C%EA%B3%A0#3%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0">5주차</a></li>
-</ul>
-
-</details>
 <ul>
     <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%E2%9C%8F%EF%B8%8F-MoveMove-Tech-%EC%A1%B0%EC%A4%80%EC%9E%A5">MediaPlayer vs ExoPlayer</a></li>
 <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%E2%9C%8F%EF%B8%8F-MoveMove-Tech-%EC%A1%B0%EC%A4%80%EC%9E%A5">비디오 스트리밍 최적화</a></li>
@@ -150,31 +115,11 @@
 </ul>
 
 **장민석**
-<details>
-<summary>개인 회고</summary>
-<ul>
-    <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%5BJ132_%EC%9E%A5%EB%AF%BC%EC%84%9D%5D-%EA%B0%9C%EC%9D%B8%ED%9A%8C%EA%B3%A0-1%EC%A3%BC%EC%B0%A8">1주차</a></li>
-    <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%5BJ132_%EC%9E%A5%EB%AF%BC%EC%84%9D%5D-%EA%B0%9C%EC%9D%B8%ED%9A%8C%EA%B3%A0-2%EC%A3%BC%EC%B0%A8">2주차</a></li>
-    <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%5BJ132_%EC%9E%A5%EB%AF%BC%EC%84%9D%5D-%EA%B0%9C%EC%9D%B8%ED%9A%8C%EA%B3%A0-3%EC%A3%BC%EC%B0%A8">3주차</a></li>
-    <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%5BJ132_%EC%9E%A5%EB%AF%BC%EC%84%9D%5D-%EA%B0%9C%EC%9D%B8%ED%9A%8C%EA%B3%A0-4%EC%A3%BC%EC%B0%A8">4주차</a></li>
-    <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%5BJ132_%EC%9E%A5%EB%AF%BC%EC%84%9D%5D-%EA%B0%9C%EC%9D%B8%ED%9A%8C%EA%B3%A0-5%EC%A3%BC%EC%B0%A8">5주차</a></li>
-</ul>
-
-</details>
 <ul>
 
 </ul>
 
 **하채리**
-<details>
-<summary>개인 회고</summary>
-<ul>
-  <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%5BJ162-%ED%95%98%EC%B1%84%EB%A6%AC%5D-%EA%B0%9C%EC%9D%B8%ED%9A%8C%EA%B3%A0-1%EC%A3%BC%EC%B0%A8">1주차</a></li>
-  <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%5BJ162-%ED%95%98%EC%B1%84%EB%A6%AC%5D-%EA%B0%9C%EC%9D%B8%ED%9A%8C%EA%B3%A0-2%EC%A3%BC%EC%B0%A8">2주차</a></li>
-  <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%5BJ162-%ED%95%98%EC%B1%84%EB%A6%AC%5D-%EA%B0%9C%EC%9D%B8%ED%9A%8C%EA%B3%A0-3%EC%A3%BC%EC%B0%A8">3주차</a></li>
-  <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%5BJ162-%ED%95%98%EC%B1%84%EB%A6%AC%5D-%EA%B0%9C%EC%9D%B8%ED%9A%8C%EA%B3%A0-5%EC%A3%BC%EC%B0%A8">5주차</a></li>
-</ul>
-</details>
 <ul>
   <li><a href="https://movemove-backend.notion.site/VOD-Station-1-Cloud-Function-API-Gateway-3607d938c1344348a56f05d90f1c6730?pvs=4">VOD Station 대체 (1) Cloud Function, API Gateway</a></li>
 </ul>
@@ -183,12 +128,64 @@ BE
 <ul>
 <li> <a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%5BBE%5D-NoSQL"> NoSQL </a> </li>
 <li> <a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%5BBE%5D-CI-CD">CI/CD </a> </li>
-
 </ul>
 
-<details>
-<summary>팀 회고</summary>
+<h2> 🐣 개인회고 </h2>
 
+<details>
+<summary>김민조</summary>
+<ul>
+    <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%5BK006_%EA%B9%80%EB%AF%BC%EC%A1%B0%5D-%EA%B0%9C%EC%9D%B8%ED%9A%8C%EA%B3%A0-1%EC%A3%BC%EC%B0%A8">1주차</a></li>
+    <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%5BK006-%EA%B9%80%EB%AF%BC%EC%A1%B0%5D-%EA%B0%9C%EC%9D%B8%ED%9A%8C%EA%B3%A0-2%EC%A3%BC%EC%B0%A8">2주차</a></li>
+    <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%5BK006-%EA%B9%80%EB%AF%BC%EC%A1%B0%5D-%EA%B0%9C%EC%9D%B8%ED%9A%8C%EA%B3%A0-3%EC%A3%BC%EC%B0%A8">3주차</a></li>
+    <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%5BK006-%EA%B9%80%EB%AF%BC%EC%A1%B0%5D-%EA%B0%9C%EC%9D%B8%ED%9A%8C%EA%B3%A0-4%EC%A3%BC%EC%B0%A8">4주차</a></li>
+</ul>
+</details>
+
+<details>
+<summary>장지호</summary>
+<ul>
+    <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%5BK034_%EC%9E%A5%EC%A7%80%ED%98%B8%5D-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0-1%EC%A3%BC%EC%B0%A8">1주차</a></li>
+    <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%5BK034_%EC%9E%A5%EC%A7%80%ED%98%B8%5D-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0-2%EC%A3%BC%EC%B0%A8">2주차</a></li>
+    <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%5BK034_%EC%9E%A5%EC%A7%80%ED%98%B8%5D-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0-3%EC%A3%BC%EC%B0%A8">3주차</a></li>
+    <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%5BK034_%EC%9E%A5%EC%A7%80%ED%98%B8%5D-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0-4%EC%A3%BC%EC%B0%A8">4주차</a></li>
+    <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%5BK034_%EC%9E%A5%EC%A7%80%ED%98%B8%5D-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0-5%EC%A3%BC%EC%B0%A8">5주차</a></li>
+</ul>
+</details>
+
+<details>
+<summary>조준장</summary>
+<ul>
+    <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%5BK039_%EC%A1%B0%EC%A4%80%EC%9E%A5%5D-%ED%9A%8C%EA%B3%A0#1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0">1주차</a></li>
+ <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%5BK039_%EC%A1%B0%EC%A4%80%EC%9E%A5%5D-%ED%9A%8C%EA%B3%A0#1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0">2주차</a></li>
+<li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%5BK039_%EC%A1%B0%EC%A4%80%EC%9E%A5%5D-%ED%9A%8C%EA%B3%A0#3%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0">3주차</a></li>
+<li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%5BK039_%EC%A1%B0%EC%A4%80%EC%9E%A5%5D-%ED%9A%8C%EA%B3%A0#3%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0">4주차</a></li>
+<li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%5BK039_%EC%A1%B0%EC%A4%80%EC%9E%A5%5D-%ED%9A%8C%EA%B3%A0#3%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0">5주차</a></li>
+</ul>
+</details>
+
+<details>
+<summary>장민석</summary>
+<ul>
+    <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%5BJ132_%EC%9E%A5%EB%AF%BC%EC%84%9D%5D-%EA%B0%9C%EC%9D%B8%ED%9A%8C%EA%B3%A0-1%EC%A3%BC%EC%B0%A8">1주차</a></li>
+    <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%5BJ132_%EC%9E%A5%EB%AF%BC%EC%84%9D%5D-%EA%B0%9C%EC%9D%B8%ED%9A%8C%EA%B3%A0-2%EC%A3%BC%EC%B0%A8">2주차</a></li>
+    <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%5BJ132_%EC%9E%A5%EB%AF%BC%EC%84%9D%5D-%EA%B0%9C%EC%9D%B8%ED%9A%8C%EA%B3%A0-3%EC%A3%BC%EC%B0%A8">3주차</a></li>
+    <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%5BJ132_%EC%9E%A5%EB%AF%BC%EC%84%9D%5D-%EA%B0%9C%EC%9D%B8%ED%9A%8C%EA%B3%A0-4%EC%A3%BC%EC%B0%A8">4주차</a></li>
+    <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%5BJ132_%EC%9E%A5%EB%AF%BC%EC%84%9D%5D-%EA%B0%9C%EC%9D%B8%ED%9A%8C%EA%B3%A0-5%EC%A3%BC%EC%B0%A8">5주차</a></li>
+</ul>
+</details>
+
+<details>
+<summary>하채리</summary>
+<ul>
+  <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%5BJ162-%ED%95%98%EC%B1%84%EB%A6%AC%5D-%EA%B0%9C%EC%9D%B8%ED%9A%8C%EA%B3%A0-1%EC%A3%BC%EC%B0%A8">1주차</a></li>
+  <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%5BJ162-%ED%95%98%EC%B1%84%EB%A6%AC%5D-%EA%B0%9C%EC%9D%B8%ED%9A%8C%EA%B3%A0-2%EC%A3%BC%EC%B0%A8">2주차</a></li>
+  <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%5BJ162-%ED%95%98%EC%B1%84%EB%A6%AC%5D-%EA%B0%9C%EC%9D%B8%ED%9A%8C%EA%B3%A0-3%EC%A3%BC%EC%B0%A8">3주차</a></li>
+  <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%5BJ162-%ED%95%98%EC%B1%84%EB%A6%AC%5D-%EA%B0%9C%EC%9D%B8%ED%9A%8C%EA%B3%A0-5%EC%A3%BC%EC%B0%A8">5주차</a></li>
+</ul>
+</details>
+
+<h2> 🐥 팀회고 </h2>
 <ul>
     <li><a href="https://jungle-heaven-58e.notion.site/231110-553a8c2c4fcc481f9ad8bd2526265ec2?pvs=4">1주차</a></li>
     <li><a href="https://jungle-heaven-58e.notion.site/231117-577e5bfcf7014d15ab2454c29aaa573e?pvs=4">2주차</a></li>
@@ -196,5 +193,3 @@ BE
     <li><a href="https://www.notion.so/231201-828458732af444359165bb827aab9dfc">4주차</a><li>
 
 </ul>
-</details>
-
