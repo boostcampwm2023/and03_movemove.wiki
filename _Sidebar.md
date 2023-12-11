@@ -187,9 +187,9 @@ BE
 
 <h2> 🐥 팀회고 </h2>
 <ul>
-    <li><a href="https://jungle-heaven-58e.notion.site/231110-553a8c2c4fcc481f9ad8bd2526265ec2?pvs=4">1주차</a></li>
-    <li><a href="https://jungle-heaven-58e.notion.site/231117-577e5bfcf7014d15ab2454c29aaa573e?pvs=4">2주차</a></li>
-    <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%F0%9F%93%86-Daily-Scrum-Week-3">3주차</a></li>
-    <li><a href="https://www.notion.so/231201-828458732af444359165bb827aab9dfc">4주차</a><li>
-
+    <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%ED%8C%80%ED%9A%8C%EA%B3%A0-1%EC%A3%BC%EC%B0%A8">1주차</a></li>
+    <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%ED%8C%80%ED%9A%8C%EA%B3%A0-2%EC%A3%BC%EC%B0%A8">2주차</a></li>
+    <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%ED%8C%80%ED%9A%8C%EA%B3%A0-3%EC%A3%BC%EC%B0%A8">3주차</a></li>
+    <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%ED%8C%80%ED%9A%8C%EA%B3%A0-4%EC%A3%BC%EC%B0%A8">4주차</a></li>
+    <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%ED%8C%80%ED%9A%8C%EA%B3%A0-5%EC%A3%BC%EC%B0%A8">5주차</a></li>
 </ul>
