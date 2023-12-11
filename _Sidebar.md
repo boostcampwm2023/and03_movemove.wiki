@@ -86,7 +86,7 @@
 
 </details>
 
-김민조
+**김민조**
 <details>
 <summary>개인 회고</summary>
 
@@ -104,7 +104,7 @@
 
 </ul>
 
-장지호
+**장지호**
 <details>
 <summary>개인 회고</summary>
 
@@ -127,7 +127,7 @@
     <li><a href="https://blothhundr.tistory.com/199">Third-Party-Library 없이 영상으로부터 빠르게 프레임 추출하기 (feat.YUV)</a></li>
 </ul>
 
-조준장
+**조준장**
 <details>
 <summary>개인 회고</summary>
 
@@ -148,7 +148,7 @@
 
 </ul>
 
-장민석
+**장민석**
 <details>
 <summary>개인 회고</summary>
 <ul>
@@ -164,7 +164,7 @@
 
 </ul>
 
-하채리
+**하채리**
 <details>
 <summary>개인 회고</summary>
 <ul>
@@ -173,10 +173,10 @@
   <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%5BJ162-%ED%95%98%EC%B1%84%EB%A6%AC%5D-%EA%B0%9C%EC%9D%B8%ED%9A%8C%EA%B3%A0-3%EC%A3%BC%EC%B0%A8">3주차</a></li>
   <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%5BJ162-%ED%95%98%EC%B1%84%EB%A6%AC%5D-%EA%B0%9C%EC%9D%B8%ED%9A%8C%EA%B3%A0-5%EC%A3%BC%EC%B0%A8">5주차</a></li>
 </ul>
+</details>
 <ul>
   <li><a href="https://movemove-backend.notion.site/VOD-Station-1-Cloud-Function-API-Gateway-3607d938c1344348a56f05d90f1c6730?pvs=4">VOD Station 대체 (1) Cloud Function, API Gateway</a></li>
 </ul>
-</details>
 
 BE
 <ul>
