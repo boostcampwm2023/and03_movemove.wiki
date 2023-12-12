@@ -189,10 +189,12 @@ LaunchedEffect가 아닌 DisposableEffect를 도입하여, 컴포넌트가 처�
 </details>
 
 <details>
-    <summary>Activity 와 Screen</summary>
+    <summary>Activity와 Screen</summary>
 
 
-# Activity 와 Screen
+# Activity와 Screen
+
+우리는 싱글 액티비티를 통해 여러개의 Screen으로 UI를 구성하려고 했다.
 
 
 </details>
