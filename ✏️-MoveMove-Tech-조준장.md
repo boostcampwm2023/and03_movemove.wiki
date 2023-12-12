@@ -187,3 +187,12 @@ LaunchedEffect가 아닌 DisposableEffect를 도입하여, 컴포넌트가 처�
 - DisposableEffect를 사용하여 ExoPlayer를 초기화하고 미디어를 재생
 
 </details>
+
+<details>
+    <summary>Activity 와 Screen</summary>
+
+
+# Activity 와 Screen
+
+
+</details>
