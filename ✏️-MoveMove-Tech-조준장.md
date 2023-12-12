@@ -156,12 +156,14 @@ MediaPlayer와 ExoPlayer는 안드로이드에서 미디어 재생을 위한 두
 ## 하나의 ExoPlayer에서 여러개의 영상이 동시 실행되는 이슈
 
 테스트 도중 하나의 ExoPlayer에서 여러개의 영상이 동시에 실행되는 이슈를 발견했다.
-원인을 찾던중 LaunchedEffect에서 uri가 변경될 때마다 새로운 미디어 소스를 설정하고 ExoPlayer 정보를 초기화하는 부분에서 초기화 되지 않고 비디오 정보가 쌓이면서 겹치는 문제가 발생하는 것으로 확인했다.
+
+이유는 다음과 같았다. LaunchedEffect에서 uri가 변경될 때마다 새로운 미디어 소스를 설정하고 ExoPlayer 정보를 초기화하는 부분에서 초기화가 이루어지지 않아, 비디오 정보가 중첩되고 겹치는 문제가 발생한 것이었다.
 
 
-위 이슈를 해결하기 위해 DisposableEffect를 통해 컴포넌트가 처음 구성될 때 또는 uri가 변경될 때마다 새로운 미디어 소스를 설정하고 ExoPlayer를 초기화하도록 구현했습니다. 또한, DisposableEffect가 해제될 때 onDispose 블록에 정의한 ExoPlayer를 종료시키고 미디어 소스를 지우도록 했다.
+위 이슈를 해결하기 위해 [LaunchedEffect를 DisposeableEffect로 바꾸면서 해결했다.](https://github.com/boostcampwm2023/and03_movemove/pull/187)
 
-위처럼 구현 후 하나의 ExoPlayer에서 여러개의 영상이 동시에 실행되는 이슈를 해결할 수 있었다.
+LaunchedEffect가 아닌 DisposableEffect를 도입하여, 컴포넌트가 처음 구성될 때 또는 uri가 변경될 때마다 새로운 미디어 소스를 설정하고 ExoPlayer를 초기화하도록 구현했다. 또한, DisposableEffect가 해제될 때 onDispose 블록에서 정의한 ExoPlayer를 종료하고 미디어 소스를 지우도록 했다.
+
 
 ``` kotlin
    DisposableEffect(uri) {
