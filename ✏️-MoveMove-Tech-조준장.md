@@ -153,4 +153,46 @@ MediaPlayer와 ExoPlayer는 안드로이드에서 미디어 재생을 위한 두
 
 - 비디오 URI가 변경될 때마다 호출되어 ExoPlayer에 새로운 미디어 소스를 설정하고 비디오를 로드
 
+## 하나의 ExoPlayer에서 여러개의 영상이 동시 실행되는 이슈
+
+테스트 도중 하나의 ExoPlayer에서 여러개의 영상이 동시에 실행되는 이슈를 발견했다.
+원인을 찾던중 LaunchedEffect에서 ExoPlayer를 초기화하는 부분에서 
+
+LaunchedEffect:
+
+LaunchedEffect는 특정 이벤트가 발생할 때 작동하는 효과 함수입니다.
+지정된 이벤트가 발생할 때 코드 블록이 실행되고, 해당 코드 블록이 종료되면 효과가 끝납니다.
+일반적으로 비동기 작업이나 특정 이벤트에 반응하는 로직을 처리할 때 사용됩니다.
+DisposableEffect:
+
+DisposableEffect는 컴포넌트가 처음 구성될 때 또는 다시 그려질 때 코드 블록을 실행하며, 해당 컴포넌트가 더 이상 사용되지 않을 때 정리(clean-up) 코드를 제공할 수 있습니다.
+DisposableEffect 내에서 onDispose 블록이 정의되어 있으면 해당 블록은 컴포넌트가 해제될 때 실행됩니다.
+ExoPlayer의 경우, 미디어 소스를 설정하고 재생하는 코드를 DisposableEffect 내에서 사용하는 것이 적절합니다. 그리고 onDispose 블록에서는 ExoPlayer를 정리하고 멈추는 등의 작업을 수행합니다.
+주어진 코드에서 두 가지 차이점은 다음과 같습니다:
+
+LaunchedEffect는 지정된 uri에 대한 미디어 소스를 설정하고 ExoPlayer를 시작하는 코드 블록을 실행합니다.
+DisposableEffect는 컴포넌트가 처음 구성될 때 또는 uri가 변경될 때마다 새로운 미디어 소스를 설정하고 ExoPlayer를 정리하는(clean-up) 코드를 포함하고 있습니다.
+즉, LaunchedEffect는 효과적으로 비동기 작업이 필요한 경우에 사용되고, DisposableEffect는 초기화 및 정리 작업이 필요한 경우에 사용됩니다.
+
+
+``` kotlin
+   DisposableEffect(uri) {
+        val dataSourceFactory: DataSource.Factory = DefaultHttpDataSource.Factory()
+        val source = HlsMediaSource.Factory(dataSourceFactory)
+            .createMediaSource(MediaItem.fromUri(uri))
+        exoPlayer.apply {
+            setMediaSource(source)
+            prepare()
+            playWhenReady = true
+            videoScalingMode = C.VIDEO_SCALING_MODE_SCALE_TO_FIT_WITH_CROPPING
+            repeatMode = Player.REPEAT_MODE_ONE
+        }
+
+        onDispose {
+            exoPlayer.stop()
+            exoPlayer.clearMediaItems()
+        }
+    }
+```
+
 </details>
