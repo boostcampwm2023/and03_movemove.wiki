@@ -2,9 +2,9 @@
 
 
 <details>
-    <summary>MediaPlayer vs ExoPlayer</summary>
+    <summary>MediaPlayer와 ExoPlayer를 비교해보자!</summary>
 
-# MediaPlayer vs ExoPlayer
+# MediaPlayer와 ExoPlayer를 비교해보자!
 
 MediaPlayer와 ExoPlayer는 안드로이드에서 미디어 재생을 위한 두 가지 주요 라이브러리이다.
 
@@ -27,10 +27,10 @@ MediaPlayer와 ExoPlayer는 안드로이드에서 미디어 재생을 위한 두
 </details>
 
 <details>
-    <summary>비디오 스트리밍 최적화</summary>
+    <summary>비디오 스트리밍을 최적화 해보자!</summary>
 
 
-# 비디오 스트리밍 최적화
+# 비디오 스트리밍을 최적화 해보자!
 
 서버로부터 받아 온 영상을 재생하기 위해 `ExoPlayer` 를 사용하고 있다.
 
@@ -44,7 +44,7 @@ MediaPlayer와 ExoPlayer는 안드로이드에서 미디어 재생을 위한 두
 ![image](https://github.com/boostcampwm2023/and03_movemove/assets/82919343/acc6d7ab-ce04-477d-b756-f0f750d630e2)
 
 ---
-# 이슈는 무엇인가?
+## 이슈는 무엇인가?
 * `ExoPlayer` 및 `AndroidView` 는 `Recomposition` 에 대해 안전한가?
 
 * 만약 그렇다면, `DisposableEffect { }` 의 `key` 인자로 넘기지 않아도 되는 것이 아닌가?
@@ -209,7 +209,7 @@ LaunchedEffect가 아닌 DisposableEffect를 도입하여, 컴포넌트가 처�
 - DisposableEffect를 사용하여 ExoPlayer를 초기화하고 미디어를 재생
 
 
-### 결과적으로 다음과 같이 최적화를 할 수 있었습니다.
+## 결과적으로 다음과 같이 최적화를 할 수 있었습니다.
 
 <img width="40%" src="https://github.com/boostcampwm2023/and03_movemove/assets/69571848/00ab7326-d498-4bfd-91c3-43f7d50346b5">      <img width="40%" src="https://github.com/boostcampwm2023/and03_movemove/assets/69571848/ffda7a67-5c7a-4904-9fb2-1b655b45c44d">
 
@@ -227,28 +227,28 @@ CPU 사용량을 평균 42%에서 18%로 감소시켜 전체적으로 57% 개선
 
 
 <details>
-    <summary>MVI에 대한 생각</summary>
+    <summary>MVI를 뿌셔보자!</summary>
 
 
-# MVI에 대한 생각
+# MVI를 뿌셔보자!
 
 
 </details>
 
 <details>
-    <summary>ExoPlayer life cycle 관리</summary>
+    <summary>ExoPlayer life cycle를 관리해보자!</summary>
 
 
-# ExoPlayer life cycle 관리
+# ExoPlayer life cycle를 관리해보자!
 
 
 
 </details>
 <details>
-    <summary>Activity와 Screen</summary>
+    <summary>Activity와 Composable로 UI를 구성해보자!</summary>
 
 
-# Activity와 Screen
+# Activity와 Composable로 UI를 구성해보자!
 
 우리는 싱글 액티비티를 통해 여러개의 Screen으로 UI를 구성하려고 했다.
 
