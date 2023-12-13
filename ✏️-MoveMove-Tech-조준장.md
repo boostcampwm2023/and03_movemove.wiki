@@ -78,7 +78,7 @@ MediaPlayer와 ExoPlayer는 안드로이드에서 미디어 재생을 위한 두
 
 ## 3개의 ExoPlayer
 
-위에서 언급한 두 가지 핵심 이점을 동시에 얻기 위해 [비디오 스트리밍 최적화](https://github.com/boostcampwm2023/and03_movemove/pull/34)를 수행했다. 이 최적화는 3개의 ExoPlayer 인스턴스를 사전에 생성하고 재활용하는 방식으로 진행되었다. 3개의 ExoPlayer를 통해 이전 화면, 현재 화면, 그리고 다음 화면의 영상을 효율적으로 처리하면서 시스템 리소스를 효과적으로 활용할 수 있었다.
+위에서 언급한 두 가지 핵심 이점을 동시에 얻기 위해 [비디오 스트리밍 최적화](https://github.com/boostcampwm2023/and03_movemove/pull/34)를 수행했다. **이 최적화는 3개의 ExoPlayer 인스턴스를 사전에 생성하고 재활용하는 방식으로 진행되었다. 3개의 ExoPlayer를 통해 이전 화면, 현재 화면, 그리고 다음 화면의 영상을 효율적으로 처리하면서 시스템 리소스를 효과적으로 활용할 수 있었다.**
 
 동시에, VideoPlayer에서 사용자의 스크롤 동작을 실시간으로 감지하여 플레이어 동작을 동적으로 조절함으로써 사용자 경험과 전반적인 성능을 향상시켰다. 이런 개선은 사용자가 화면을 스크롤할 때마다 최적화된 동작을 제공함으로써 부드러운 비디오 재생을 확보할 수 있었다.
 
@@ -179,12 +179,12 @@ MediaPlayer와 ExoPlayer는 안드로이드에서 미디어 재생을 위한 두
 
 테스트 도중 하나의 ExoPlayer에서 여러개의 영상이 동시에 실행되는 이슈를 발견했다.
 
-이유는 다음과 같았다. LaunchedEffect에서 uri가 변경될 때마다 새로운 미디어 소스를 설정하고 ExoPlayer 정보를 초기화하는 부분에서 초기화가 이루어지지 않아, 비디오 정보가 중첩되고 겹치는 문제가 발생한 것이었다.
+이유는 다음과 같았다. **LaunchedEffect에서 uri가 변경될 때마다 새로운 미디어 소스를 설정하고 ExoPlayer 정보를 초기화하는 부분에서 초기화가 이루어지지 않아, 비디오 정보가 중첩되고 겹치는 문제가 발생한 것이었다.**
 
 
 위 이슈를 해결하기 위해 [LaunchedEffect를 DisposeableEffect로 바꾸면서 해결했다.](https://github.com/boostcampwm2023/and03_movemove/pull/187)
 
-LaunchedEffect가 아닌 DisposableEffect를 도입하여, 컴포넌트가 처음 구성될 때 또는 uri가 변경될 때마다 새로운 미디어 소스를 설정하고 ExoPlayer를 초기화하도록 구현했다. 또한, DisposableEffect가 해제될 때 onDispose 블록에서 정의한 ExoPlayer를 종료하고 미디어 소스를 지우도록 했다.
+LaunchedEffect가 아닌 DisposableEffect를 도입하여, **컴포넌트가 처음 구성될 때 또는 uri가 변경될 때마다 새로운 미디어 소스를 설정하고 ExoPlayer를 초기화하도록 구현했다. 또한, DisposableEffect가 해제될 때 onDispose 블록에서 정의한 ExoPlayer를 종료하고 미디어 소스를 지우도록 했다.**
 
 
 ``` kotlin
@@ -217,10 +217,7 @@ LaunchedEffect가 아닌 DisposableEffect를 도입하여, 컴포넌트가 처�
 
 안드로이드 스튜디오 Profiler를 통해 개선 전과 후를 비교했습니다.위 그림과 같이 3개의 ExoPlayer를 재활용하여 비디오 스트리밍 하는 것이 CPU 사용량을 최적화하고 메모리 소비를 줄이며 전력 소모를 감소시킨다는 것을 확인할 수 있었습니다. 
 
-CPU 사용량을 평균 42%에서 18%로 감소시켜 전체적으로 57% 개선되었습니다.
-
-
-
+**CPU 사용량을 평균 42%에서 18%로 감소시켜 전체적으로 57% 개선되었습니다.**
 
 
 </details>
@@ -234,7 +231,7 @@ CPU 사용량을 평균 42%에서 18%로 감소시켜 전체적으로 57% 개선
 
 남녀노소 안드로이드 팀은 [위와 같은 이유](https://github.com/boostcampwm2023/and03_movemove/wiki/%EB%82%A8%EB%85%80%EB%85%B8%EC%86%8C-%EC%95%88%EB%93%9C%EB%A1%9C%EC%9D%B4%EB%93%9C-%ED%8C%80%EC%9D%80-%EC%99%9C-%EC%9D%B4%EB%9F%B0-%EC%84%A0%ED%83%9D%EC%9D%84-%ED%96%88%EB%8A%94%EA%B0%80%3F#mvi)와 비디오 스트리밍 및 비디오 업로드 페이지의 특성으로, 사용자의 제스처나 터치가 빈번하게 발생할 수 있다고 생각했다. 
 
-MVVM에서는 이 모든 동작을 VM에서 구현하게 되는데, 이때 코드가 복잡해지고 각 기능이 어떻게 동작하는지 쉽게 이해하기 어려울 것으로 판단했다. 이에 반해, MVI에서는 Intent를 사용하여 사용자 작업의 모든 행위를 명시하고 관리함으로써 코드를 간결하게 유지할 수 있다고 생각했다. 
+MVVM에서는 이 모든 동작을 VM에서 구현하게 되는데, 이때 코드가 복잡해지고 각 기능이 어떻게 동작하는지 쉽게 이해하기 어려울 것으로 판단했다. 이에 반해, **MVI에서는 Intent를 사용하여 사용자 작업의 모든 행위를 명시하고 관리함으로써 코드를 간결하게 유지할 수 있다고 생각했다.**
 
 이러한 이유로 MVI 디자인 패턴을 도입하여 프로젝트를 진행하게 되었다.
 
@@ -268,12 +265,12 @@ data class StateDispatchEffect<STATE, EVENT, EFFECT>(
 ```
 
 use 함수는 주어진 viewModel을 기반으로 상태(State), 이벤트(Event), 이펙트(Effect)를 다루기 위한 Compose-friendly한 유틸리티 함수이다.
-- STATE는 상태를 나타내는 타입으로, 해당 상태는 viewModel의 state 플로우를 통해 수집된다.
-- EVENT는 사용자의 액션 또는 이벤트를 나타내는 타입입니다. viewModel의 event 메서드를 호출하여 이벤트를 처리한다.
-- EFFECT는 비동기적인 작업의 결과 또는 부가적인 효과를 나타내는 타입으로, viewModel의 effect 플로우를 통해 수집된다.
-- StateDispatchEffect 데이터 클래스는 use 함수에서 반환하는 데이터 클래스로, 현재 상태, 이벤트 디스패치 함수, 이펙트 플로우를 포함합니다.
+- `STATE`는 상태를 나타내는 타입으로, 해당 상태는 viewModel의 state 플로우를 통해 수집된다.
+- `EVENT`는 사용자의 액션 또는 이벤트를 나타내는 타입입니다. viewModel의 event 메서드를 호출하여 이벤트를 처리한다.
+- `EFFECT`는 비동기적인 작업의 결과 또는 부가적인 효과를 나타내는 타입으로, viewModel의 effect 플로우를 통해 수집된다.
+- `StateDispatchEffect`는 use 함수에서 반환하는 데이터 클래스로, 현재 상태, 이벤트 디스패치 함수, 이펙트 플로우를 포함합니다.
 
-이렇게 정의된 use 함수와 StateDispatchEffect 데이터 클래스는 Compose 기반 앱에서 MVI 아키텍처를 쉽게 구현하고 사용할 수 있도록 도와주는 유틸리티이다.
+**이렇게 정의된 use 함수와 StateDispatchEffect 데이터 클래스는 Compose 기반 앱에서 MVI 아키텍처를 쉽게 구현하고 사용할 수 있도록 도와주는 유틸리티이다.**
 
 ``` kotlin
 interface BaseContract<STATE, EVENT, EFFECT> {
@@ -284,11 +281,11 @@ interface BaseContract<STATE, EVENT, EFFECT> {
 ```
 
 위 MVI 아키텍처에서 사용되는 기본적인 계약을 정의한 인터페이스이다.
-state는 현재 뷰의 상태를 나타내는 StateFlow로, 뷰는 해당 상태를 수신하여 UI를 업데이트한다.
-effect는 비동기 작업의 결과나 부가적인 효과를 나타내는 SharedFlow로, 뷰는 해당 이펙트를 수신하여 추가적인 작업을 수행한다.
-event는 사용자의 액션 또는 이벤트를 처리하는 메서드로, 뷰에서 발생한 이벤트를 받아서 처리하고, 필요한 경우 상태를 업데이트하고 이펙트를 발생시킨다.
+`state`는 현재 뷰의 상태를 나타내는 StateFlow로, 뷰는 해당 상태를 수신하여 UI를 업데이트한다.
+`effect`는 비동기 작업의 결과나 부가적인 효과를 나타내는 SharedFlow로, 뷰는 해당 이펙트를 수신하여 추가적인 작업을 수행한다.
+`event`는 사용자의 액션 또는 이벤트를 처리하는 메서드로, 뷰에서 발생한 이벤트를 받아서 처리하고, 필요한 경우 상태를 업데이트하고 이펙트를 발생시킨다.
 
-이 인터페이스를 구현하는 구현체는 ViewModel로, 상태, 이벤트 처리, 이펙트에 관한 기본적인 계약을 제공하게 된다. 
+**이 인터페이스를 구현하는 구현체는 ViewModel로, 상태, 이벤트 처리, 이펙트에 관한 기본적인 계약을 제공하게 된다. **
 이를 통해 일관된 방식으로 MVI 아키텍처를 구현하고 사용할 수 있다.
 
 
@@ -312,12 +309,72 @@ Screen에서는 주로 상태를 UI에 렌더링하고 사용자 액션을 event
 </details>
 
 <details>
-    <summary>ExoPlayer life cycle를 관리해보자!</summary>
+    <summary>ExoPlayer Lifecycle를 관리해보자!(feat.DisposableEffect)</summary>
 
 
-# ExoPlayer life cycle를 관리해보자!
+# ExoPlayer Lifecycle를 관리해보자!(feat.DisposableEffect)
+
+ExoPlayer를 통해 비디오 스트리밍중 백그라운드로 이동하게 되면 [ExoPlayer가 파괴되지 않는 이슈](https://github.com/boostcampwm2023/and03_movemove/issues/55)를 발견했다.
+
+이슈를 접했을 때 바로 Activity Lifecycle을 활용할 수 있을 것으로 생각했다. 그러나 Compose에서 Lifecycle에 접근하는 방법을 잘 알지 못해 공식 문서를 참고했다. [Compose 부수 효과 공식 문서](https://developer.android.com/jetpack/compose/side-effects?hl=ko#snapshotFlow)를 보게되면 DisposableEffect를 사용하여 라이프사이클 이벤트를 감지하고 이에 대한 처리를 수행할 수 있다는 것을 알 수 있다. 위 공식 문서를 이해하면 다음과 같다.
+
+DisposableEffect는 Composable이 처음 구성될 때 실행되며, 해당 Composable이 해제될 때 onDispose 블록 안의 작업을 수행할 수 있는 부수 효과이다. LifecycleEventObserver를 정의하여 라이프사이클 이벤트를 관찰하고, 해당 이벤트에 따라 필요한 동작을 수행할 수 있다. Composable이 해제될 때 onDispose가 실행되며, DisposableEffect가 해제될 때 수행할 작업을 정의한다.
+
+위 공식 문서를 읽고 내 코드에 응용하면 다음과 같다.
+
+``` kotlin
+
+        DisposableEffect(lifecycleOwner) {
+            val observer = LifecycleEventObserver { _, event ->
+                if (event == Lifecycle.Event.ON_RESUME) {
+                    when (pagerState.settledPage % 3) {
+                        0 -> {
+                            exoPlayerPair.first.play()
+                            exoPlayerPair.second.pause()
+                            exoPlayerPair.third.pause()
+                        }
+
+                        1 -> {
+                            exoPlayerPair.first.pause()
+                            exoPlayerPair.second.play()
+                            exoPlayerPair.third.pause()
+                        }
+
+                        2 -> {
+                            exoPlayerPair.first.pause()
+                            exoPlayerPair.second.pause()
+                            exoPlayerPair.third.play()
+                        }
+                    }
+                } else if (event == Lifecycle.Event.ON_STOP) {
+                    exoPlayerPair.first.pause()
+                    exoPlayerPair.second.pause()
+                    exoPlayerPair.third.pause()
+                }
+            }
+
+            lifecycleOwner.lifecycle.addObserver(observer)
+
+            onDispose {
+                lifecycleOwner.lifecycle.removeObserver(observer)
+                exoPlayerPair.first.release()
+                exoPlayerPair.second.release()
+                exoPlayerPair.third.release()
+            }
+        }
 
 
+``` 
+
+위의 코드를 보면 DisposableEffect를 사용하여 Composable의 생명주기 이벤트를 관찰하고, 해당 이벤트에 따라 ExoPlayer를 조작하는 부수 효과를 구현한 것이다.
+
+- DisposableEffect 블록에서는 lifecycleOwner의 라이프사이클 이벤트를 감지한다.
+- ON_RESUME 이벤트가 발생하면 pagerState.settledPage를 기준으로 현재 페이지를 판별하여 ExoPlayer를 제어한다.
+- ON_STOP 이벤트가 발생하면 모든 ExoPlayer를 일시 정지시킨다.
+- onDispose 블록에서는 라이프사이클 옵저버를 제거하고, 모든 ExoPlayer를 해제한다.
+쉽게 말해, 해당 코드는 페이지가 백그라운드로 이동하게 되면 ExoPlayer를 일시 정지하고, 페이지가 다시 화면으로 나타날 때 현재 화면에 해당하는 ExoPlayer가 다시 실행한다. 페이지가 화면에서 완전히 사라질 때는 모든 ExoPlayer 자원을 해제하는 역할을 한다.
+
+**이렇듯, 위 공식문서를 읽고 Activity Lifecycle과 DisposableEffect를 활용하여 이슈를 해결했다.**
 
 </details>
 <details>
