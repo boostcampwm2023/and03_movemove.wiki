@@ -104,8 +104,6 @@
 <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%E2%9C%8F%EF%B8%8F-MoveMove-Tech-%EC%A1%B0%EC%A4%80%EC%9E%A5">비디오 스트리밍을 최적화 해보자!</a></li>
 <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%E2%9C%8F%EF%B8%8F-MoveMove-Tech-%EC%A1%B0%EC%A4%80%EC%9E%A5">MVI를 뿌셔보자!</a></li>
 <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%E2%9C%8F%EF%B8%8F-MoveMove-Tech-%EC%A1%B0%EC%A4%80%EC%9E%A5">ExoPlayer Lifecycle를 관리해보자!(feat.DisposableEffect)</a></li>
-<li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%E2%9C%8F%EF%B8%8F-MoveMove-Tech-%EC%A1%B0%EC%A4%80%EC%9E%A5">Activity와 Composable로 UI를 구성해보자!</a></li>
-
 </ul>
 
 **장민석**
