@@ -225,6 +225,25 @@ CPU 사용량을 평균 42%에서 18%로 감소시켜 전체적으로 57% 개선
 
 </details>
 
+
+<details>
+    <summary>MVI에 대한 생각</summary>
+
+
+# MVI에 대한 생각
+
+
+</details>
+
+<details>
+    <summary>ExoPlayer life cycle 관리</summary>
+
+
+# ExoPlayer life cycle 관리
+
+
+
+</details>
 <details>
     <summary>Activity와 Screen</summary>
 
@@ -235,3 +254,4 @@ CPU 사용량을 평균 42%에서 18%로 감소시켜 전체적으로 57% 개선
 
 
 </details>
+
