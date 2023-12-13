@@ -377,14 +377,3 @@ DisposableEffect는 Composable이 처음 구성될 때 실행되며, 해당 Comp
 **이렇듯, 위 공식문서를 읽고 Activity Lifecycle과 DisposableEffect를 활용하여 이슈를 해결했다.**
 
 </details>
-<details>
-    <summary>Activity와 Composable로 UI를 구성해보자!</summary>
-
-
-# Activity와 Composable로 UI를 구성해보자!
-
-우리는 싱글 액티비티를 통해 여러개의 Screen으로 UI를 구성하려고 했다.
-
-
-</details>
-
