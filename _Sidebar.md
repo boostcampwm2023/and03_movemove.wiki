@@ -73,6 +73,8 @@
 <summary>6주차</summary>
 <ul>
     <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%F0%9F%93%86-Daily-Scrum-Week-6#-day26">Day26</a></li>
+    <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%F0%9F%93%86-Daily-Scrum-Week-6#-day27">Day27</a></li>
+    <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%F0%9F%93%86-Daily-Scrum-Week-6#-day28">Day28</a></li>
 </ul>
 </details>
 <h2> ✏️ MoveMove 개발 일지</h2>
