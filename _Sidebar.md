@@ -111,6 +111,7 @@
 **장민석**
 <ul>
   <li><a href="https://movemove-backend.notion.site/VOD-Station-2-VPC-subnet-NAT-Gateway-fd2fd12f6c87439d863b0090f7897db5?pvs=4">VOD Station 대체 (2) VPC Subnet, NAT Gateway</a></li>
+  <li><a href="https://movemove-backend.notion.site/419fcd15a8d14625832e36b6e8124777?pvs=4">랜덤으로 비디오 응답하기</a></li>
 </ul>
 
 **하채리**
