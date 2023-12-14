@@ -110,7 +110,7 @@
 
 **장민석**
 <ul>
-
+  <li><a href="https://movemove-backend.notion.site/VOD-Station-2-VPC-subnet-NAT-Gateway-fd2fd12f6c87439d863b0090f7897db5?pvs=4">VOD Station 대체 (2) VPC Subnet, NAT Gateway</a></li>
 </ul>
 
 **하채리**
@@ -118,12 +118,7 @@
   <li><a href="https://movemove-backend.notion.site/VOD-Station-1-Cloud-Function-API-Gateway-3607d938c1344348a56f05d90f1c6730?pvs=4">VOD Station 대체 (1) Cloud Function, API Gateway</a></li>
   <li><a href="https://movemove-backend.notion.site/ffmpeg-1-fe829bdf2e64465899081270a69f8d2f?pvs=4">ffmpeg (1)</a></li>
   <li><a href="https://movemove-backend.notion.site/NestJS-3-Exception-Filter-823c8d2ead4045eb837fb437cb061e9b?pvs=4">NestJS (3) Exception Filter</a></li>
-</ul>
-
-BE
-<ul>
-<li> <a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%5BBE%5D-NoSQL"> NoSQL </a> </li>
-<li> <a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%5BBE%5D-CI-CD">CI/CD </a> </li>
+  <li><a href="https://movemove-backend.notion.site/Presigned-URL-6b2787a1bb734fbbb49e2ac4eb8c27f5?pvs=4">Presigned URL</a></li>
 </ul>
 
 <h2> 🐣 개인회고 </h2>
