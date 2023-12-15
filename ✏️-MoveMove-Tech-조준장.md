@@ -51,6 +51,7 @@ MediaPlayer와 ExoPlayer는 안드로이드에서 미디어 재생을 위한 두
 
 * 만약 그렇다면, 매 페이지마다 새로운 객체를 생성하지 않을 방법은 없는가?
 
+---
 
 ## ExoPlayer를 하나만 생성하고 재구성하는 방식
 ### 장점
@@ -67,6 +68,7 @@ MediaPlayer와 ExoPlayer는 안드로이드에서 미디어 재생을 위한 두
 ### 단점
 - 메모리 사용량이 증가할 수 있다. 
 - 여러 개의 ExoPlayer 인스턴스를 유지하기 때문에 메모리 소비가 높아질 수 있다.
+---
 
 ## 결론적으로..
 
@@ -172,6 +174,7 @@ MediaPlayer와 ExoPlayer는 안드로이드에서 미디어 재생을 위한 두
 ```
 
 - 비디오 URI가 변경될 때마다 호출되어 ExoPlayer에 새로운 미디어 소스를 설정하고 비디오를 로드
+---
 
 ## 하나의 ExoPlayer에서 여러개의 영상이 동시 실행되는 이슈
 
@@ -206,6 +209,7 @@ LaunchedEffect가 아닌 DisposableEffect를 도입하여, **컴포넌트가 처
 ```
 - DisposableEffect를 사용하여 ExoPlayer를 초기화하고 미디어를 재생
 
+---
 
 ## 결과적으로 다음과 같이 최적화를 할 수 있었습니다.
 
@@ -217,6 +221,7 @@ LaunchedEffect가 아닌 DisposableEffect를 도입하여, **컴포넌트가 처
 
 **CPU 사용량을 평균 42%에서 18%로 감소시켜 전체적으로 57% 개선되었습니다.**
 
+---
 
 </details>
 
