@@ -184,4 +184,5 @@
     <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%ED%8C%80%ED%9A%8C%EA%B3%A0-3%EC%A3%BC%EC%B0%A8">3주차</a></li>
     <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%ED%8C%80%ED%9A%8C%EA%B3%A0-4%EC%A3%BC%EC%B0%A8">4주차</a></li>
     <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%ED%8C%80%ED%9A%8C%EA%B3%A0-5%EC%A3%BC%EC%B0%A8">5주차</a></li>
+    <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%ED%8C%80%ED%9A%8C%EA%B3%A0-6%EC%A3%BC%EC%B0%A8">6주차</a></li>
 </ul>
