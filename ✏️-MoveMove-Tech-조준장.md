@@ -40,9 +40,6 @@ MediaPlayer와 ExoPlayer는 안드로이드에서 미디어 재생을 위한 두
 
 이 과정에서, `VerticalPager` 와 `ExoPlayer` 및 `PlayerView` 를 함께 사용하여 각 페이지마다 새로운 ExoPlayer를 생성하고 있는데, 이로 인해 스크롤 중에 많은 비디오를 스트리밍할 때 영상이 끊기고 서비스가 느려지는 현상이 나타났다. 곧 **최적화**에 대한 고민을 시작하게 됐다.
 
-![image](https://github.com/boostcampwm2023/and03_movemove/assets/82919343/b9cacd36-91e9-4fe1-ba3d-5b8cb79a4444)
-![image](https://github.com/boostcampwm2023/and03_movemove/assets/82919343/acc6d7ab-ce04-477d-b756-f0f750d630e2)
-
 ---
 ## 이슈는 무엇인가?
 
