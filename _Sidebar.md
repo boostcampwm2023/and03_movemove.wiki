@@ -103,7 +103,7 @@
 **조준장**
 <ul>
     <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%E2%9C%8F%EF%B8%8F-MoveMove-Tech-%EC%A1%B0%EC%A4%80%EC%9E%A5">MediaPlayer와 ExoPlayer를 비교해보자!</a></li>
-<li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%E2%9C%8F%EF%B8%8F-MoveMove-Tech-%EC%A1%B0%EC%A4%80%EC%9E%A5">비디오 스트리밍을 최적화 해보자!</a></li>
+<li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%EB%B9%84%EB%94%94%EC%98%A4-%EC%8A%A4%ED%8A%B8%EB%A6%AC%EB%B0%8D%EC%9D%84-%EC%B5%9C%EC%A0%81%ED%99%94-%ED%95%B4%EB%B3%B4%EC%9E%90!">비디오 스트리밍을 최적화 해보자!</a></li>
 <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%E2%9C%8F%EF%B8%8F-MoveMove-Tech-%EC%A1%B0%EC%A4%80%EC%9E%A5">MVI를 뿌셔보자!</a></li>
 <li><a href="https://github.com/boostcampwm2023/and03_movemove/wiki/%E2%9C%8F%EF%B8%8F-MoveMove-Tech-%EC%A1%B0%EC%A4%80%EC%9E%A5">ExoPlayer Lifecycle를 관리해보자!(feat.DisposableEffect)</a></li>
 </ul>
